@@ -4,16 +4,17 @@
 [![Security](https://img.shields.io/github/actions/workflow/status/DcBexter/Cannonrun/codeql.yml?branch=master&label=Security)](../../actions/workflows/codeql.yml)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-support-FF5E5B?logo=kofi&logoColor=white)](https://ko-fi.com/DcBexter)
 
-Historical browser prototype by Milan Burgmann. Existing `public_html/` uses Crafty 0.6.2 and JavaScript and is preserved as project history.
+**Prototype of a racing game for the browser, inspired by "Die total verrückte Rallye"**
 
-Future direction: a modern game inspired by **Die total verrückte Rallye**, using a non-JavaScript stack. Engine and architecture remain undecided; repository maintenance does not start that rewrite.
+An old project by Milan Burgmann, kept as a memory. It is not a finished game and is no longer developed.
 
-## Maintenance
+## Try it
 
-PRs, pushes to `master` and weekly runs validate GitHub workflows, JavaScript syntax and presence of prototype entry point/assets. CodeQL scans existing JavaScript; dependency review checks recognized manifests. No gameplay, browser rendering or production compatibility is verified.
+1. Download the [files as a ZIP](https://github.com/DcBexter/Cannonrun/archive/refs/heads/master.zip) and extract them.
+2. Open `public_html/index.html` in your browser.
 
-Renovate manages CI dependencies. All managed updates, including major and security updates, may auto-merge after **Required maintenance** and **CodeQL** pass. These static checks do not prove gameplay compatibility. Dependabot handles available security updates; bundled Crafty/Zepto files have no managed package manifest and are not automatically upgraded.
+It was made for browsers of its time and has not been tested in current ones.
 
-This is historical code, not a supported production game. No automatic publishing, deployment or release. Scheduled workflow and bot configuration become effective after merge.
+---
 
-[License](LICENSE)
+[License](LICENSE) · [Technical details](CONTRIBUTING.md)
