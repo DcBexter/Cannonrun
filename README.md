@@ -1,5 +1,9 @@
 # Cannonrun
 
+[![Build](https://img.shields.io/github/actions/workflow/status/DcBexter/Cannonrun/maintenance.yml?branch=master&label=Build)](../../actions/workflows/maintenance.yml)
+[![Security](https://img.shields.io/github/actions/workflow/status/DcBexter/Cannonrun/codeql.yml?branch=master&label=Security)](../../actions/workflows/codeql.yml)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-support-FF5E5B?logo=kofi&logoColor=white)](https://ko-fi.com/DcBexter)
+
 Historical browser prototype by Milan Burgmann. Existing `public_html/` uses Crafty 0.6.2 and JavaScript and is preserved as project history.
 
 Future direction: a modern game inspired by **Die total verrückte Rallye**, using a non-JavaScript stack. Engine and architecture remain undecided; repository maintenance does not start that rewrite.
