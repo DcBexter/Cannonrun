@@ -12,4 +12,4 @@ There is nothing to play here yet. This repository only holds a first test from 
 
 ---
 
-[License](LICENSE) · [Technical details](CONTRIBUTING.md)
+[License](LICENSE) · [Technical details](CONTRIBUTING.md) · [More software](https://dcbexter.github.io/en/)
